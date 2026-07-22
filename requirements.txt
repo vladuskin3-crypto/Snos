@@ -1,1 +1,1 @@
-TelegramBotAPI
+pyTelegramBotAPI
